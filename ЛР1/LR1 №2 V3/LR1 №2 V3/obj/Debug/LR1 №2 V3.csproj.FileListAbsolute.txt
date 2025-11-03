@@ -1,0 +1,7 @@
+C:\Users\IOQ\source\repos\LR1 №2 V3\LR1 №2 V3\bin\Debug\LR1 №2 V3.exe.config
+C:\Users\IOQ\source\repos\LR1 №2 V3\LR1 №2 V3\bin\Debug\LR1 №2 V3.exe
+C:\Users\IOQ\source\repos\LR1 №2 V3\LR1 №2 V3\bin\Debug\LR1 №2 V3.pdb
+C:\Users\IOQ\source\repos\LR1 №2 V3\LR1 №2 V3\obj\Debug\LR1 №2 V3.csproj.AssemblyReference.cache
+C:\Users\IOQ\source\repos\LR1 №2 V3\LR1 №2 V3\obj\Debug\LR1 №2 V3.csproj.CoreCompileInputs.cache
+C:\Users\IOQ\source\repos\LR1 №2 V3\LR1 №2 V3\obj\Debug\LR1 №2 V3.exe
+C:\Users\IOQ\source\repos\LR1 №2 V3\LR1 №2 V3\obj\Debug\LR1 №2 V3.pdb
